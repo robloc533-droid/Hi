@@ -1,0 +1,354 @@
+-- ts file was generated at discord.gg/25ms
+
+local _call3 = game:GetService('Players')
+local _call5 = game:GetService('ReplicatedStorage')
+local _call7 = game:GetService('UserInputService')
+local _LocalPlayer8 = _call3.LocalPlayer
+local _call14 = _call5:WaitForChild('Packages'):WaitForChild('Net'):WaitForChild('RE/352aad58-c786-4998-886b-3e4fa390721e')
+local _call16 = Instance.new('ScreenGui')
+
+_call16.IgnoreGuiInset = true
+_call16.ResetOnSpawn = false
+_call16.Parent = _LocalPlayer8:WaitForChild('PlayerGui')
+
+local _call20 = Instance.new('Frame')
+
+_call20.Size = UDim2.new(0, 300, 0, 320)
+_call20.Position = UDim2.new(0.5, -150, 0.5, -160)
+_call20.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_call20.BorderSizePixel = 0
+_call20.Parent = _call16
+
+local _call28 = Instance.new('UICorner')
+
+_call28.CornerRadius = UDim.new(0, 14)
+_call28.Parent = _call20
+
+local _call32 = Instance.new('UIStroke')
+
+_call32.Color = Color3.fromRGB(255, 0, 0)
+_call32.Thickness = 3
+_call32.Parent = _call20
+
+local _call36 = Instance.new('TextLabel')
+
+_call36.Size = UDim2.new(1, 0, 0, 45)
+_call36.BackgroundTransparency = 1
+_call36.Text = 'TEMEKA SPAMMER'
+_call36.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call36.Font = Enum.Font.GothamBold
+_call36.TextSize = 22
+_call36.Parent = _call20
+
+_call36.InputBegan:Connect(function(_46)
+    local _ = _46.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _46.UserInputType == Enum.UserInputType.Touch
+end)
+_call36.InputChanged:Connect(function(_58, _58_2, _58_3)
+    local _ = _58.UserInputType == Enum.UserInputType.MouseMovement
+    local _ = _58.UserInputType == Enum.UserInputType.Touch
+end)
+_call7.InputChanged:Connect(function(_70, _70_2, _70_3) end)
+_call7.InputEnded:Connect(function(_74)
+    local _ = _74.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _74.UserInputType == Enum.UserInputType.Touch
+end)
+
+local _call84 = Instance.new('ScrollingFrame')
+
+_call84.Size = UDim2.new(1, -16, 1, -16)
+_call84.Position = UDim2.new(0, 8, 0, 48)
+_call84.BackgroundTransparency = 1
+_call84.ScrollBarThickness = 8
+_call84.ScrollBarImageColor3 = Color3.fromRGB(255, 0, 0)
+_call84.Parent = _call20
+
+local _call92 = Instance.new('UIListLayout')
+
+_call92.Padding = UDim.new(0, 8)
+_call92.SortOrder = Enum.SortOrder.Name
+_call92.Parent = _call84
+
+for _99, _99_2 in ipairs(_call84:GetChildren())do
+    _99_2:IsA('Frame')
+    _99_2:Destroy()
+end
+for _106, _106_2 in ipairs(_call3:GetPlayers())do
+    local _ = _106_2 == _LocalPlayer8
+    local _call109 = Instance.new('Frame')
+
+    _call109.Size = UDim2.new(1, 0, 0, 55)
+    _call109.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+    _call109.BorderSizePixel = 0
+    _call109.Parent = _call84
+
+    local _call115 = Instance.new('UICorner')
+
+    _call115.CornerRadius = UDim.new(0, 10)
+    _call115.Parent = _call109
+
+    local _call126 = Instance.new('ImageLabel')
+
+    _call126.Size = UDim2.new(0, 42, 0, 42)
+    _call126.Position = UDim2.new(0, 10, 0.5, -21)
+    _call126.BackgroundTransparency = 1
+    _call126.Image = _call3:GetUserThumbnailAsync(_106_2.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size48x48)
+    _call126.Parent = _call109
+
+    local _call132 = Instance.new('UICorner')
+
+    _call132.CornerRadius = UDim.new(1, 0)
+    _call132.Parent = _call126
+
+    local _call136 = Instance.new('TextButton')
+
+    _call136.Size = UDim2.new(1, -140, 1, 0)
+    _call136.Position = UDim2.new(0, 62, 0, 0)
+    _call136.BackgroundTransparency = 1
+    _call136.Text = _106_2.DisplayName .. ' (@' .. _106_2.Name .. ')'
+    _call136.TextColor3 = Color3.fromRGB(255, 255, 255)
+    _call136.Font = Enum.Font.GothamSemibold
+    _call136.TextXAlignment = Enum.TextXAlignment.Left
+    _call136.TextWrapped = true
+    _call136.TextScaled = false
+    _call136.TextSize = 15
+    _call136.Parent = _call109
+
+    _call136.MouseButton1Click:Connect(function(_155, _155_2, _155_3, _155_4, _155_5)
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'balloon')
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'ragdoll')
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'inverse')
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'rocket')
+    end)
+
+    local _call165 = Instance.new('TextButton')
+
+    _call165.Size = UDim2.new(0, 38, 0, 38)
+    _call165.Position = UDim2.new(1, -88, 0.5, -19)
+    _call165.BackgroundColor3 = Color3.fromRGB(0, 120, 215)
+    _call165.Text = '\u{1f464}'
+    _call165.TextColor3 = Color3.fromRGB(255, 255, 255)
+    _call165.Font = Enum.Font.SourceSansBold
+    _call165.TextSize = 24
+    _call165.Parent = _call109
+
+    local _call177 = Instance.new('UICorner')
+
+    _call177.CornerRadius = UDim.new(0, 8)
+    _call177.Parent = _call165
+
+    _call165.MouseButton1Click:Connect(function()
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'control')
+    end)
+
+    local _call187 = Instance.new('TextButton')
+
+    _call187.Size = UDim2.new(0, 38, 0, 38)
+    _call187.Position = UDim2.new(1, -45, 0.5, -19)
+    _call187.BackgroundColor3 = Color3.fromRGB(180, 0, 0)
+    _call187.Text = '\u{26d3}\u{fe0f}'
+    _call187.TextColor3 = Color3.fromRGB(255, 255, 255)
+    _call187.Font = Enum.Font.SourceSansBold
+    _call187.TextSize = 24
+    _call187.Parent = _call109
+
+    local _call199 = Instance.new('UICorner')
+
+    _call199.CornerRadius = UDim.new(0, 8)
+    _call199.Parent = _call187
+
+    _call187.MouseButton1Click:Connect(function()
+        _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _106_2, 'jail')
+    end)
+end
+
+_call84.CanvasSize = UDim2.new(0, 0, 0, (_call92.AbsoluteContentSize.Y + 10))
+
+_call3.PlayerAdded:Connect(function(_216, _216_2)
+    for _219, _219_2 in ipairs(_call84:GetChildren())do
+        _219_2:IsA('Frame')
+        _219_2:Destroy()
+    end
+    for _226, _226_2 in ipairs(_call3:GetPlayers())do
+        local _ = _226_2 == _LocalPlayer8
+        local _call229 = Instance.new('Frame')
+
+        _call229.Size = UDim2.new(1, 0, 0, 55)
+        _call229.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+        _call229.BorderSizePixel = 0
+        _call229.Parent = _call84
+
+        local _call235 = Instance.new('UICorner')
+
+        _call235.CornerRadius = UDim.new(0, 10)
+        _call235.Parent = _call229
+
+        local _call246 = Instance.new('ImageLabel')
+
+        _call246.Size = UDim2.new(0, 42, 0, 42)
+        _call246.Position = UDim2.new(0, 10, 0.5, -21)
+        _call246.BackgroundTransparency = 1
+        _call246.Image = _call3:GetUserThumbnailAsync(_226_2.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size48x48)
+        _call246.Parent = _call229
+
+        local _call252 = Instance.new('UICorner')
+
+        _call252.CornerRadius = UDim.new(1, 0)
+        _call252.Parent = _call246
+
+        local _call256 = Instance.new('TextButton')
+
+        _call256.Size = UDim2.new(1, -140, 1, 0)
+        _call256.Position = UDim2.new(0, 62, 0, 0)
+        _call256.BackgroundTransparency = 1
+        _call256.Text = _226_2.DisplayName .. ' (@' .. _226_2.Name .. ')'
+        _call256.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call256.Font = Enum.Font.GothamSemibold
+        _call256.TextXAlignment = Enum.TextXAlignment.Left
+        _call256.TextWrapped = true
+        _call256.TextScaled = false
+        _call256.TextSize = 15
+        _call256.Parent = _call229
+
+        _call256.MouseButton1Click:Connect(function(_275, _275_2, _275_3, _275_4, _275_5)
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'balloon')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'ragdoll')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'inverse')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'rocket')
+        end)
+
+        local _call285 = Instance.new('TextButton')
+
+        _call285.Size = UDim2.new(0, 38, 0, 38)
+        _call285.Position = UDim2.new(1, -88, 0.5, -19)
+        _call285.BackgroundColor3 = Color3.fromRGB(0, 120, 215)
+        _call285.Text = '\u{1f464}'
+        _call285.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call285.Font = Enum.Font.SourceSansBold
+        _call285.TextSize = 24
+        _call285.Parent = _call229
+
+        local _call297 = Instance.new('UICorner')
+
+        _call297.CornerRadius = UDim.new(0, 8)
+        _call297.Parent = _call285
+
+        _call285.MouseButton1Click:Connect(function()
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'control')
+        end)
+
+        local _call307 = Instance.new('TextButton')
+
+        _call307.Size = UDim2.new(0, 38, 0, 38)
+        _call307.Position = UDim2.new(1, -45, 0.5, -19)
+        _call307.BackgroundColor3 = Color3.fromRGB(180, 0, 0)
+        _call307.Text = '\u{26d3}\u{fe0f}'
+        _call307.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call307.Font = Enum.Font.SourceSansBold
+        _call307.TextSize = 24
+        _call307.Parent = _call229
+
+        local _call319 = Instance.new('UICorner')
+
+        _call319.CornerRadius = UDim.new(0, 8)
+        _call319.Parent = _call307
+
+        _call307.MouseButton1Click:Connect(function()
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _226_2, 'jail')
+        end)
+    end
+
+    _call84.CanvasSize = UDim2.new(0, 0, 0, (_call92.AbsoluteContentSize.Y + 10))
+end)
+_call3.PlayerRemoving:Connect(function(_336, _336_2)
+    for _339, _339_2 in ipairs(_call84:GetChildren())do
+        _339_2:IsA('Frame')
+        _339_2:Destroy()
+    end
+    for _346, _346_2 in ipairs(_call3:GetPlayers())do
+        local _ = _346_2 == _LocalPlayer8
+        local _call349 = Instance.new('Frame')
+
+        _call349.Size = UDim2.new(1, 0, 0, 55)
+        _call349.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+        _call349.BorderSizePixel = 0
+        _call349.Parent = _call84
+
+        local _call355 = Instance.new('UICorner')
+
+        _call355.CornerRadius = UDim.new(0, 10)
+        _call355.Parent = _call349
+
+        local _call366 = Instance.new('ImageLabel')
+
+        _call366.Size = UDim2.new(0, 42, 0, 42)
+        _call366.Position = UDim2.new(0, 10, 0.5, -21)
+        _call366.BackgroundTransparency = 1
+        _call366.Image = _call3:GetUserThumbnailAsync(_346_2.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size48x48)
+        _call366.Parent = _call349
+
+        local _call372 = Instance.new('UICorner')
+
+        _call372.CornerRadius = UDim.new(1, 0)
+        _call372.Parent = _call366
+
+        local _call376 = Instance.new('TextButton')
+
+        _call376.Size = UDim2.new(1, -140, 1, 0)
+        _call376.Position = UDim2.new(0, 62, 0, 0)
+        _call376.BackgroundTransparency = 1
+        _call376.Text = _346_2.DisplayName .. ' (@' .. _346_2.Name .. ')'
+        _call376.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call376.Font = Enum.Font.GothamSemibold
+        _call376.TextXAlignment = Enum.TextXAlignment.Left
+        _call376.TextWrapped = true
+        _call376.TextScaled = false
+        _call376.TextSize = 15
+        _call376.Parent = _call349
+
+        _call376.MouseButton1Click:Connect(function(_395, _395_2, _395_3, _395_4, _395_5)
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _346_2, 'balloon')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _346_2, 'ragdoll')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _346_2, 'inverse')
+            _call14:FireServer('78a772b6-9e1c-4827-ab8b-04a07838f298', _346_2, 'rocket')
+        end)
+
+        local _call405 = Instance.new('TextButton')
+
+        _call405.Size = UDim2.new(0, 38, 0, 38)
+        _call405.Position = UDim2.new(1, -88, 0.5, -19)
+        _call405.BackgroundColor3 = Color3.fromRGB(0, 120, 215)
+        _call405.Text = '\u{1f464}'
+        _call405.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call405.Font = Enum.Font.SourceSansBold
+        _call405.TextSize = 24
+        _call405.Parent = _call349
+
+        local _call417 = Instance.new('UICorner')
+
+        _call417.CornerRadius = UDim.new(0, 8)
+        _call417.Parent = _call405
+
+        _call405.MouseButton1Click:Connect(function() end)
+
+        local _call426 = Instance.new('TextButton')
+
+        _call426.Size = UDim2.new(0, 38, 0, 38)
+        _call426.Position = UDim2.new(1, -45, 0.5, -19)
+        _call426.BackgroundColor3 = Color3.fromRGB(180, 0, 0)
+        _call426.Text = '\u{26d3}\u{fe0f}'
+        _call426.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _call426.Font = Enum.Font.SourceSansBold
+        _call426.TextSize = 24
+        _call426.Parent = _call349
+
+        local _call438 = Instance.new('UICorner')
+
+        _call438.CornerRadius = UDim.new(0, 8)
+        _call438.Parent = _call426
+
+        _call426.MouseButton1Click:Connect(function() end)
+    end
+
+    _call84.CanvasSize = UDim2.new(0, 0, 0, (_call92.AbsoluteContentSize.Y + 10))
+end)
